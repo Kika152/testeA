@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Página de Erika</title>
+  <style>
+    body {
+      background-color: #f0f8ff;
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      color: #ff6600;
+      text-align: center;
+      font-size: 36px;
+    }
+
+    h2 {
+      color: #0055aa;
+    }
+
+    table {
+      border-collapse: collapse;
+    }
+
+    td, th {
+      border: 1px solid black;
+      padding: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Olá! Eu sou Doralice___________</h1>
+
+  <h2>Sobre Mim</h2>
+  <p>
+    ___________________________
+    ___________________________
+  </p>
+
+  <h2>Meus Hobbies</h2>
+  <ul>
+    <li>__Basquetebol_________</li>
+    <li>___Voleibol________</li>
+    <li>__Natação_________</li>
+  </ul>
+
+  <h2>Meus Animais Favoritos</h2>
+  <table>
+    <tr>
+      <th>Animal</th>
+      <th>Nome</th>
+      <th>Habitat</th>
+    </tr>
+    <tr>
+      <td>___Coelho________</td>
+      <td>___Barbabé________</td>
+      <td>____Toquinhas_______</td>
+    </tr>
+    <tr>
+      <td>__Camelo_________</td>
+      <td>__José_________</td>
+      <td>____Deserto da Beleza_______</td>
+    </tr>
+  </table>
+
+  <br>
+  <a href="_Mundo Animal__________">Meu site favorito</a>
+
+</body>
+</html>
